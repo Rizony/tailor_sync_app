@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129035145276",
+    "project_id": "tailorsync-6a96f",
+    "storage_bucket": "tailorsync-6a96f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129035145276:android:5158fc01720b1f44543339",
+        "android_client_info": {
+          "package_name": "com.example.tailor_sync_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvWYyac9lpdxCaAVqRCaBgNqui7eBzjT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
